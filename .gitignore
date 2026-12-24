@@ -1,2 +1,18 @@
-﻿/tmp
+﻿*.dev
+# Compiled files
+*.o
+*.exe
+*.res
+*.a
+*.dll
+
+# Dev-C++ generated
+Makefile.win
 *.dev
+
+# Backup files
+*.bak
+*.tmp
+
+# Other
+/tmp

@@ -1,0 +1,34 @@
+/* THIS FILE WILL BE OVERWRITTEN BY DEV-C++ */
+/* DO NOT EDIT! */
+
+#include <windows.h> // include for version info constants
+
+
+//
+// TO CHANGE VERSION INFORMATION, EDIT PROJECT OPTIONS...
+//
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILETYPE VFT_APP
+{
+  BLOCK "StringFileInfo"
+  {
+    BLOCK "040904E4"
+    {
+      VALUE "CompanyName", "Mostafa"
+      VALUE "FileVersion", "0.1.0.0"
+      VALUE "FileDescription", "mstool - touch linux command in window"
+      VALUE "InternalName", "mstool"
+      VALUE "LegalCopyright", "Copyright (C) 2016"
+      VALUE "LegalTrademarks", ""
+      VALUE "OriginalFilename", "mstool.exe"
+      VALUE "ProductName", "mstool"
+      VALUE "ProductVersion", "0.1.0.0"
+    }
+  }
+  BLOCK "VarFileInfo"
+  {
+    VALUE "Translation", 0x0409, 1252
+  }
+}
