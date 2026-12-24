@@ -5,6 +5,7 @@
 *.res
 *.a
 *.dll
+*.layout
 
 # Dev-C++ generated
 Makefile.win
